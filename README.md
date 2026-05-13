@@ -1,4 +1,4 @@
-# 🛢️ IFP Petro — Lead Ghost Detection & Recovery Agent
+# IFP Petro — Lead Ghost Detection & Recovery Agent
 
 An AI-powered CRM intelligence system that detects B2B leads at risk of going silent ("ghosting") and automatically generates personalized recovery strategies and outreach messages using a 3-step agentic pipeline powered by Google Gemini.
 
@@ -10,9 +10,9 @@ Built for **IFP Petro**, a recycled base oils provider serving industrial client
 
 - **CSV Upload or Mock Data** — Load your CRM leads via drag-and-drop CSV or use pre-built mock data (13 realistic leads)
 - **3-Step AI Pipeline** — Sequential agentic workflow where each step feeds the next:
-  1. 🔴 **Risk Detection** — Calculates a Ghosting Probability score (0–100%) using temporal decay, signal viscosity, and friction point analysis
-  2. 🟡 **Strategy Engine** — Chooses the best recovery manoeuvre (Value-Add / Soft Check-in / Executive Escalation) with justification
-  3. 🟢 **Outreach Writer** — Drafts personalized LinkedIn messages and emails with low-friction CTAs
+  1.  **Risk Detection** — Calculates a Ghosting Probability score (0–100%) using temporal decay, signal viscosity, and friction point analysis
+  2.  **Strategy Engine** — Chooses the best recovery manoeuvre (Value-Add / Soft Check-in / Executive Escalation) with justification
+  3.  **Outreach Writer** — Drafts personalized LinkedIn messages and emails with low-friction CTAs
 - **Lead Dashboard** — Premium dark-mode UI with glassmorphism cards, risk gauges, temperature bars, and stat pills
 - **Single or Batch Analysis** — Analyze one lead at a time or run the pipeline across all leads
 - **Risk Filtering** — Filter leads by High / Medium / Low risk or Pending status
@@ -20,13 +20,13 @@ Built for **IFP Petro**, a recycled base oils provider serving industrial client
 
 ---
 
-## 🖥️ Screenshots
+##  Screenshots
 
 The dashboard displays lead cards with metadata (days since contact, interaction count, channel), a temperature bar, and an "Analyze" button. After analysis, a modal shows tabbed results for Risk / Strategy / Outreach.
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -116,7 +116,7 @@ Interactive API docs available at **http://localhost:8000/docs** (Swagger UI).
 
 ---
 
-## 🧠 How the Pipeline Works
+## How the Pipeline Works
 
 ```
 CSV Upload → Data Ingestion → Lead Dashboard
@@ -169,7 +169,7 @@ Your CSV should include these columns:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
@@ -182,7 +182,7 @@ Your CSV should include these columns:
 
 ---
 
-## 📖 Key Concepts
+## Key Concepts
 
 | Concept | Technical Implementation | Physics Metaphor |
 |---------|------------------------|------------------|
